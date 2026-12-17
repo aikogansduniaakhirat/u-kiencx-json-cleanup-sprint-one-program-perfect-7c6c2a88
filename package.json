@@ -1,0 +1,10 @@
+{
+  "name": "u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88",
+  "private": true,
+  "type": "module",
+  "description": "make.fun entry: one Node.js 22 JSON cleanup program, judged on correctness, efficiency and clarity",
+  "scripts": {
+    "build": "mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts",
+    "start": "node main.ts"
+  }
+}
